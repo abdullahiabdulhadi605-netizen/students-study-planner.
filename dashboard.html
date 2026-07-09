@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Students Study Planner</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+<span>Study Planner</span>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-book"></i>
+
+Subjects
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-list-check"></i>
+
+Tasks
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-calendar-days"></i>
+
+Calendar
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-note-sticky"></i>
+
+Notes
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-chart-line"></i>
+
+Progress
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-gear"></i>
+
+Settings
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main Content -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h2>
+
+Welcome Back
+
+</h2>
+
+<p>
+
+Have a productive study session today.
+
+</p>
+
+</div>
+
+<div class="top-icons">
+
+<i class="fa-solid fa-bell"></i>
+
+<i class="fa-solid fa-moon"></i>
+
+<img
+src="https://i.pravatar.cc/100"
+alt="Profile">
+
+</div>
+
+</header>
+    
+    <section class="overview">
+
+    <div class="welcome-card">
+
+        <div>
+
+            <h2 id="welcome-message">
+
+                Welcome Back
+
+            </h2>
+
+            <p id="today-date">
+
+                Monday, 13 July 2026
+
+            </p>
+
+        </div>
+
+        <button class="study-btn">
+
+            Start Studying
+
+        </button>
+
+    </div>
+
+    <div class="overview-grid">
+
+        <div class="overview-box">
+
+            <h3>Today's Goal</h3>
+
+            <h1>4 Hours</h1>
+
+            <p>Target Study Time</p>
+
+        </div>
+
+        <div class="overview-box">
+
+            <h3>Study Streak</h3>
+
+            <h1>12 Days</h1>
+
+            <p>Keep it going!</p>
+
+        </div>
+
+        <div class="overview-box">
+
+            <h3>Upcoming Exams</h3>
+
+            <h1>2</h1>
+
+            <p>This Week</p>
+
+        </div>
+
+    </div>
+
+</section>
+    
+    <section class="planner-section">
+
+<div class="calendar-card">
+
+<h3>
+
+Today's Schedule
+
+</h3>
+
+<p id="live-date">
+
+Loading...
+
+</p>
+
+<div class="schedule-list">
+
+<div class="schedule-item">
+
+<span>08:00 AM</span>
+
+<p>Mathematics Revision</p>
+
+</div>
+
+<div class="schedule-item">
+
+<span>10:30 AM</span>
+
+<p>Computer Science</p>
+
+</div>
+
+<div class="schedule-item">
+
+<span>02:00 PM</span>
+
+<p>Complete Assignments</p>
+
+</div>
+
+<div class="schedule-item">
+
+<span>07:00 PM</span>
+
+<p>Evening Study Session</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="goal-card">
+
+<h3>
+
+Today's Progress
+
+</h3>
+
+<div class="progress-circle">
+
+75%
+
+</div>
+
+<p>
+
+You have completed 3 out of 4 study sessions today.
+
+</p>
+
+<button class="study-btn">
+
+Continue Studying
+
+</button>
+
+</div>
+
+</section>
+
+<section class="dashboard-cards">
+
+<div class="card">
+
+<h3>Subjects</h3>
+
+<h1>8</h1>
+
+<p>Active Subjects</p>
+
+</div>
+
+<div class="card">
+
+<h3>Today's Tasks</h3>
+
+<h1>12</h1>
+
+<p>Pending Tasks</p>
+
+</div>
+
+<div class="card">
+
+<h3>Study Hours</h3>
+
+<h1>5.5h</h1>
+
+<p>Today</p>
+
+</div>
+
+<div class="card">
+
+<h3>Progress</h3>
+
+<h1>85%</h1>
+
+<p>This Week</p>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>
